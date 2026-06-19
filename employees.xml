@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<employees>
+    <employee>
+        <id>101</id>
+        <name>John</name>
+        <salary>50000</salary>
+    </employee>
+
+    <employee>
+        <id>102</id>
+        <name>Mary</name>
+        <salary>60000</salary>
+    </employee>
+</employees>

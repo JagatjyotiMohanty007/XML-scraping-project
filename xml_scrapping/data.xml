@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<library>
+    <book>
+        <title>Python Basics</title>
+        <author>John Smith</author>
+    </book>
+
+    <book>
+        <title>Data Science</title>
+        <author>Mary Jones</author>
+    </book>
+</library>
